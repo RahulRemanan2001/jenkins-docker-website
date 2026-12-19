@@ -1,0 +1,15 @@
+
+services:
+  website:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: jenkins-docker-website:latest
+
+    container_name: sample-website
+
+    ports:
+      - "8081:80"
+
+    restart: unless-stopped
