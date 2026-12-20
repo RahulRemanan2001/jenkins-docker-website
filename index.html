@@ -1,21 +1,38 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jenkins Docker Website trial-4</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Jenkins ECR CI/CD Project</title>
+    <style>
+        body {
+            background: #101827;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 120px;
+        }
+
+        h1 {
+            color: #38bdf8;
+        }
+
+        .container {
+            background: #1e293b;
+            padding: 40px;
+            margin: auto;
+            width: 60%;
+            border-radius: 15px;
+        }
+    </style>
 </head>
 <body>
     <div class="container">
-        <h1>Welcome to My Website!</h1>
-        <p>This website is deployed using Jenkins CI/CD and Docker.</p>
-        <h3>DevOps Automation Project</h3>
-        <p>GitHub → Jenkins → Docker → Nginx</p>
-        <button onclick="alert('Website is working!')">
-            Test Website
-        </button>
+        <h1>Welcome to Jenkins CI/CD!</h1>
+        <h2>Docker + Jenkins + Amazon ECR</h2>
+        <p>This website is deployed using an automated pipeline.</p>
+        <p>Source Code: GitHub</p>
+        <p>Containerization: Docker</p>
+        <p>CI/CD: Jenkins</p>
+        <p>Image Registry: Amazon ECR</p>
     </div>
 </body>
 </html>
